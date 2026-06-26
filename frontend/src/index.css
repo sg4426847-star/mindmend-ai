@@ -1,0 +1,60 @@
+/* ============================================================
+   MindMend AI — Design tokens
+   Palette: a "held breath" calm — sage, warm clay, soft cream.
+   Deliberately avoiding clinical blue/white and AI-default dark mode.
+   ============================================================ */
+
+:root {
+  --sage-950: #1f2b22;
+  --sage-800: #2f4334;
+  --sage-600: #4a6b53;
+  --sage-300: #a8c3ad;
+  --sage-100: #dde9de;
+
+  --clay-500: #c47a5a;
+  --clay-300: #e3b59a;
+
+  --cream-50: #faf6ef;
+  --cream-100: #f3ecdf;
+
+  --ink: #2a2620;
+  --ink-soft: #6b6357;
+
+  --font-display: 'Fraunces', 'Georgia', serif;
+  --font-body: 'Manrope', -apple-system, sans-serif;
+
+  --radius-lg: 22px;
+  --radius-md: 14px;
+  --radius-sm: 8px;
+
+  --shadow-soft: 0 8px 30px rgba(47, 67, 52, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--cream-50);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

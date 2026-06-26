@@ -1,0 +1,21 @@
+# Environment variables / secrets — NEVER commit these
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+*.db
+backend/mindmend.db
+venv/
+.venv/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / editor
+.DS_Store
+.vscode/
+*.log
